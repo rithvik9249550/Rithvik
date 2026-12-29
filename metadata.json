@@ -1,0 +1,6 @@
+{
+  "name": "Better Everyday",
+  "description": "Personal fitness and bodybuilding tracker with Obsidian Liquid Glass design, gyroscope reflections, 6-day split tracking, progressive overload, nutrition, calendar history, and body measurements.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
